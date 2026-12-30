@@ -1,6 +1,6 @@
 from dataclasses import dataclass
 from dotenv import load_dotenv
-
+# For Dynamic System Prompts
 from langchain.agents import create_agent
 from langchain.agents.middleware import ModelRequest, ModelResponse, dynamic_prompt
 
@@ -35,5 +35,6 @@ response=agent.invoke({
 'messages':[{'role':'user','content':'Explain PCA.'}]
 
 },context=Context(user_role='child'))
+# Any type of user_roles like child, beginner, expert 
 
 print(response)
